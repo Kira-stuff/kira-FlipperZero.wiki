@@ -1,0 +1,1 @@
+Guide original en anglais : https://docs.flipperzero.one/
