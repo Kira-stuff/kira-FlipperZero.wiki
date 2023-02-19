@@ -1,1 +1,0 @@
-Ce guide à été traduit à partir du guide officiel (https://docs.flipperzero.one/) pour la communauté francophone. 
